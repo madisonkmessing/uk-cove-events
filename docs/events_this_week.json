@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-16T04:31:24.801220Z",
-  "week_of": "2026-11-16",
-  "count": 10,
+  "generated_at": "2026-11-23T05:29:06.608338Z",
+  "week_of": "2026-11-23",
+  "count": 12,
   "events": [
     {
-      "title": "Kentucky vs. Grambling State",
+      "title": "Kentucky Volleyball vs. Vanderbilt",
       "source": "uk_athletics",
       "start": null,
       "end": null,
-      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
-      "description": "7:00 pm",
-      "url": "https://www.kentuckytourism.com/",
+      "location": "Savannah, Ga.",
+      "description": "8:30 pm",
+      "url": "https://ukathletics.com/sports/wvball/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
@@ -21,80 +21,12 @@
       "is_top_pick": true
     },
     {
-      "title": "Kentucky Men's Swimming & Diving vs. OSU Invite",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Columbus, Ohio | McCorkle Aquatic Pavilion",
-      "description": "All Day",
-      "url": "https://ukathletics.com/sports/mswim/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Men's Tennis vs. 2026 NCAA Singles Championship",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Athens, Ga.",
-      "description": "TBA",
-      "url": "https://ukathletics.com/sports/mten/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Men's Swimming & Diving vs. OSU Invite",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Columbus, Ohio | McCorkle Aquatic Pavilion",
-      "description": "All Day",
-      "url": "https://ukathletics.com/sports/mswim/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Men's Swimming & Diving vs. OSU Invite",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Columbus, Ohio | McCorkle Aquatic Pavilion",
-      "description": "All Day",
-      "url": "https://ukathletics.com/sports/mswim/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Volleyball vs. SEC Tournament - Opening Round",
+      "title": "Kentucky Volleyball vs. SEC Tournament - Championship Match",
       "source": "uk_athletics",
       "start": null,
       "end": null,
       "location": "Savannah, Ga.",
-      "description": "TBA",
+      "description": "7:00 pm",
       "url": "https://ukathletics.com/sports/wvball/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
@@ -106,11 +38,79 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Men's Swimming & Diving vs. OSU Invite",
+      "title": "Kentucky Women's Basketball vs. Maine",
       "source": "uk_athletics",
       "start": null,
       "end": null,
-      "location": "Columbus, Ohio | McCorkle Aquatic Pavilion",
+      "location": "Ocean Center / Daytona Beach, Fla.",
+      "description": "4:45 pm",
+      "url": "https://ukathletics.com/sports/wbball/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky vs. Wichita State",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
+      "description": "9:00 pm",
+      "url": "https://www.renewalbyandersen.com",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky vs. Louisville",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Lexington, Ky.",
+      "description": "12:00 pm",
+      "url": "https://www.kyfb.com/insurance/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky Women's Basketball vs. South Dakota State",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Ocean Center / Daytona Beach, Fla.",
+      "description": "3:30 pm",
+      "url": "https://ukathletics.com/sports/wbball/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky Men's Swimming & Diving vs. World Championships",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Beijing, China",
       "description": "All Day",
       "url": "https://ukathletics.com/sports/mswim/schedule/",
       "open_to_all_uk": true,
@@ -123,29 +123,12 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Women's Basketball vs. Marshall",
+      "title": "Kentucky Men's Basketball at Virginia",
       "source": "uk_athletics",
       "start": null,
       "end": null,
-      "location": "Historic Memorial Coliseum",
-      "description": "6:00 pm",
-      "url": "https://ukathletics.com/sports/wbball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Men's Basketball vs. Indiana",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Lucas Oil Stadium | Indianapolis",
-      "description": "8:00 pm",
+      "location": "John Paul Jones Arena | Charlottesville, Va.",
+      "description": "7:15 pm",
       "url": "https://ukathletics.com/sports/mbball/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
@@ -157,18 +140,69 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Football at Missouri",
+      "title": "Kentucky vs. Clemson",
       "source": "uk_athletics",
       "start": null,
       "end": null,
-      "location": "Columbia, Mo.",
-      "description": "7:30 pm",
-      "url": "https://ukathletics.com/sports/football/schedule/",
+      "location": "Rupp Arena at Central Bank Center",
+      "description": "7:00 pm",
+      "url": "https://www.centralbank.com/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
         "sports",
         "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky Track & Field vs. Sharon Colyear Season Opener (Day 1)",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Boston, Mass. | Boston Univ. Track & Tennis Center",
+      "description": "TBA",
+      "url": "https://ukathletics.com/sports/track/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Christmas at Mustard Seed Hill.",
+      "source": "tadoo",
+      "start": "2026-11-27T22:00:00+00:00",
+      "end": null,
+      "location": "Mustard Seed Hill",
+      "description": "This historic campus will transform into a glowing spectacle, with a dazzling light display and other enchanting features. Highlights include a gingerbread house exhibit, an artisans\u2019 market with handcrafted gifts, a holiday tent caf\u00e8 with live music",
+      "url": null,
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "community",
+        "lexington"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Southern Lights Holiday Festival.",
+      "source": "tadoo",
+      "start": "2026-11-27T22:30:00+00:00",
+      "end": null,
+      "location": "Kentucky Horse Park",
+      "description": "This annual event has been helping Kentuckians get in the festive spirit for more than 20 years. Attendees can drive through more than three miles of extravagant holiday lights before heading inside to meet Santa, visit a petting zoo or take mini-tra",
+      "url": null,
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "community",
+        "lexington"
       ],
       "score": 2.0,
       "is_top_pick": false
