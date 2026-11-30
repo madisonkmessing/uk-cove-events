@@ -1,108 +1,40 @@
 {
-  "generated_at": "2026-11-23T05:29:06.608338Z",
-  "week_of": "2026-11-23",
+  "generated_at": "2026-11-30T05:54:19.776157Z",
+  "week_of": "2026-11-30",
   "count": 12,
   "events": [
     {
-      "title": "Kentucky Volleyball vs. Vanderbilt",
-      "source": "uk_athletics",
-      "start": null,
+      "title": "CKCB: Celebrating America Through Music",
+      "source": "tadoo",
+      "start": "2026-12-06T20:00:00+00:00",
       "end": null,
-      "location": "Savannah, Ga.",
-      "description": "8:30 pm",
-      "url": "https://ukathletics.com/sports/wvball/schedule/",
+      "location": "Haggin Auditorium - Transylvania Universty",
+      "description": "Join CKCB on Sunday, December 6th @ 3pm for a FREE final celebration of America\u2019s 250th anniversary, as well as seasonal favorites, in Transylvania University\u2019s Haggin Auditorium.",
+      "url": null,
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
-        "sports",
-        "school spirit"
+        "community",
+        "lexington"
       ],
-      "score": 2.0,
+      "score": 5.5,
       "is_top_pick": true
     },
     {
-      "title": "Kentucky Volleyball vs. SEC Tournament - Championship Match",
-      "source": "uk_athletics",
-      "start": null,
+      "title": "Fayette 4-H Breakfast with Santa.",
+      "source": "tadoo",
+      "start": "2026-12-12T14:00:00+00:00",
       "end": null,
-      "location": "Savannah, Ga.",
-      "description": "7:00 pm",
-      "url": "https://ukathletics.com/sports/wvball/schedule/",
+      "location": "Fayette Co. Extension Office",
+      "description": "All are invited to visit Santa, Mrs. Claus and some of his 4-H animal friends at this pancake breakfast fundraiser. A select group of local adult and 4-H young entrepreneurs will have crafts and gifts for sale, and local student musicians will perfor",
+      "url": null,
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
-        "sports",
-        "school spirit"
+        "community",
+        "lexington"
       ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Women's Basketball vs. Maine",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Ocean Center / Daytona Beach, Fla.",
-      "description": "4:45 pm",
-      "url": "https://ukathletics.com/sports/wbball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky vs. Wichita State",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
-      "description": "9:00 pm",
-      "url": "https://www.renewalbyandersen.com",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky vs. Louisville",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Lexington, Ky.",
-      "description": "12:00 pm",
-      "url": "https://www.kyfb.com/insurance/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Women's Basketball vs. South Dakota State",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Ocean Center / Daytona Beach, Fla.",
-      "description": "3:30 pm",
-      "url": "https://ukathletics.com/sports/wbball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
+      "score": 4.0,
       "is_top_pick": false
     },
     {
@@ -157,6 +89,23 @@
       "is_top_pick": false
     },
     {
+      "title": "Kentucky Volleyball vs. Furman",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Lexington, Ky.",
+      "description": "7:00 pm",
+      "url": "https://ukathletics.com/sports/wvball/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
       "title": "Kentucky Track & Field vs. Sharon Colyear Season Opener (Day 1)",
       "source": "uk_athletics",
       "start": null,
@@ -174,35 +123,86 @@
       "is_top_pick": false
     },
     {
-      "title": "Christmas at Mustard Seed Hill.",
-      "source": "tadoo",
-      "start": "2026-11-27T22:00:00+00:00",
+      "title": "Kentucky Track & Field vs. Commodore Winter Challenge",
+      "source": "uk_athletics",
+      "start": null,
       "end": null,
-      "location": "Mustard Seed Hill",
-      "description": "This historic campus will transform into a glowing spectacle, with a dazzling light display and other enchanting features. Highlights include a gingerbread house exhibit, an artisans\u2019 market with handcrafted gifts, a holiday tent caf\u00e8 with live music",
-      "url": null,
+      "location": "Nashville, Tenn. | Vanderbilt Rec. & Wellness Center",
+      "description": "TBA",
+      "url": "https://ukathletics.com/sports/track/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
-        "community",
-        "lexington"
+        "sports",
+        "school spirit"
       ],
       "score": 2.0,
       "is_top_pick": false
     },
     {
-      "title": "Southern Lights Holiday Festival.",
-      "source": "tadoo",
-      "start": "2026-11-27T22:30:00+00:00",
+      "title": "Kentucky Track & Field vs. Sharon Colyear Season Opener (Day 2)",
+      "source": "uk_athletics",
+      "start": null,
       "end": null,
-      "location": "Kentucky Horse Park",
-      "description": "This annual event has been helping Kentuckians get in the festive spirit for more than 20 years. Attendees can drive through more than three miles of extravagant holiday lights before heading inside to meet Santa, visit a petting zoo or take mini-tra",
-      "url": null,
+      "location": "Boston, Mass. | Boston Univ. Track & Tennis Center",
+      "description": "TBA",
+      "url": "https://ukathletics.com/sports/track/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
-        "community",
-        "lexington"
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky vs. Appalachian State",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
+      "description": "1:00 pm",
+      "url": "https://ukhealthcare.uky.edu",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky Women's Basketball vs. Bellarmine",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Historic Memorial Coliseum",
+      "description": "2:00 pm",
+      "url": "https://ukathletics.com/sports/wbball/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky vs. Bryant",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
+      "description": "7:30 pm",
+      "url": "https://collegiatemobile.com/uk-kentucky-mobile/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
       ],
       "score": 2.0,
       "is_top_pick": false
