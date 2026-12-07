@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T05:54:19.776157Z",
-  "week_of": "2026-11-30",
+  "generated_at": "2026-12-07T05:56:15.943429Z",
+  "week_of": "2026-12-07",
   "count": 12,
   "events": [
     {
-      "title": "CKCB: Celebrating America Through Music",
+      "title": "The Lexington Theatre Company Quartet at Kenwick Table",
       "source": "tadoo",
-      "start": "2026-12-06T20:00:00+00:00",
+      "start": "2026-12-19T00:00:00+00:00",
       "end": null,
-      "location": "Haggin Auditorium - Transylvania Universty",
-      "description": "Join CKCB on Sunday, December 6th @ 3pm for a FREE final celebration of America\u2019s 250th anniversary, as well as seasonal favorites, in Transylvania University\u2019s Haggin Auditorium.",
+      "location": "Kenwick Table",
+      "description": "Come hear our incredible The Lexington Theatre Company Quartet perform unique arrangements of your favorite showtunes!  It's always a packed house and so much fun!  \n\nFREE to attend! Drinks and food available from Kenwick Table",
       "url": null,
       "open_to_all_uk": true,
       "interest_signal": 0,
@@ -38,11 +38,62 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Men's Swimming & Diving vs. World Championships",
+      "title": "Vienna Light Orchestra Christmas Tour.",
+      "source": "tadoo",
+      "start": "2026-12-20T00:00:00+00:00",
+      "end": null,
+      "location": "Singletary Center for The Arts",
+      "description": "Vienna Light Orchestra brings its Christmas concert to the stage with live orchestral music, extraordinary vocalists, immersive lighting and a forest of brilliantly lit Christmas trees. Inspired by Vienna traditions, this show combines an unforgettab",
+      "url": null,
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "community",
+        "lexington"
+      ],
+      "score": 4.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Freeform: An Intuitive Movement & Arts Gathering",
+      "source": "tadoo",
+      "start": "2026-12-08T22:00:00+00:00",
+      "end": null,
+      "location": "Cannabuzz Bar & Dispensary",
+      "description": "**Note: Freeform classes are moved to Tuesday nights for the months of Dec. and Jan. due to construction at Cannabuzz. We will be in the main lounge with a bartender available for whoever would like to purchase drinks and other goodies. Cannabuzz...",
+      "url": null,
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "community",
+        "lexington"
+      ],
+      "score": 3.5,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky vs. Bryant",
       "source": "uk_athletics",
       "start": null,
       "end": null,
-      "location": "Beijing, China",
+      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
+      "description": "7:30 pm",
+      "url": "https://collegiatemobile.com/uk-kentucky-mobile/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky Men's Swimming & Diving vs. Winter Diving Nationals",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Midland, Texas",
       "description": "All Day",
       "url": "https://ukathletics.com/sports/mswim/schedule/",
       "open_to_all_uk": true,
@@ -55,13 +106,13 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Men's Basketball at Virginia",
+      "title": "Kentucky Women's Swimming & Diving vs. Winter Diving Nationals",
       "source": "uk_athletics",
       "start": null,
       "end": null,
-      "location": "John Paul Jones Arena | Charlottesville, Va.",
-      "description": "7:15 pm",
-      "url": "https://ukathletics.com/sports/mbball/schedule/",
+      "location": "Midland, Texas",
+      "description": "All Day",
+      "url": "https://ukathletics.com/sports/wswim/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
@@ -72,13 +123,13 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky vs. Clemson",
+      "title": "Kentucky vs. Louisville",
       "source": "uk_athletics",
       "start": null,
       "end": null,
       "location": "Rupp Arena at Central Bank Center",
-      "description": "7:00 pm",
-      "url": "https://www.centralbank.com/",
+      "description": "9:00 pm",
+      "url": "https://www.kyfb.com/insurance/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
@@ -89,12 +140,12 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Volleyball vs. Furman",
+      "title": "Kentucky Volleyball vs. Purdue",
       "source": "uk_athletics",
       "start": null,
       "end": null,
       "location": "Lexington, Ky.",
-      "description": "7:00 pm",
+      "description": "2:30 pm",
       "url": "https://ukathletics.com/sports/wvball/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
@@ -106,13 +157,13 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Track & Field vs. Sharon Colyear Season Opener (Day 1)",
+      "title": "Kentucky Men's Swimming & Diving vs. Tennessee",
       "source": "uk_athletics",
       "start": null,
       "end": null,
-      "location": "Boston, Mass. | Boston Univ. Track & Tennis Center",
-      "description": "TBA",
-      "url": "https://ukathletics.com/sports/track/schedule/",
+      "location": "Lexington, Ky. | Lancaster Aquatic Center",
+      "description": "4:00 pm",
+      "url": "https://ukathletics.com/sports/mswim/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
@@ -123,13 +174,13 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Track & Field vs. Commodore Winter Challenge",
+      "title": "Kentucky Women's Swimming & Diving vs. Tennessee",
       "source": "uk_athletics",
       "start": null,
       "end": null,
-      "location": "Nashville, Tenn. | Vanderbilt Rec. & Wellness Center",
-      "description": "TBA",
-      "url": "https://ukathletics.com/sports/track/schedule/",
+      "location": "Lexington, Ky. | Lancaster Aquatic Center",
+      "description": "4:00 pm",
+      "url": "https://ukathletics.com/sports/wswim/schedule/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
@@ -140,64 +191,13 @@
       "is_top_pick": false
     },
     {
-      "title": "Kentucky Track & Field vs. Sharon Colyear Season Opener (Day 2)",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Boston, Mass. | Boston Univ. Track & Tennis Center",
-      "description": "TBA",
-      "url": "https://ukathletics.com/sports/track/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky vs. Appalachian State",
+      "title": "Kentucky vs. Louisville",
       "source": "uk_athletics",
       "start": null,
       "end": null,
       "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
-      "description": "1:00 pm",
-      "url": "https://ukhealthcare.uky.edu",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Women's Basketball vs. Bellarmine",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Historic Memorial Coliseum",
-      "description": "2:00 pm",
-      "url": "https://ukathletics.com/sports/wbball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky vs. Bryant",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
-      "description": "7:30 pm",
-      "url": "https://collegiatemobile.com/uk-kentucky-mobile/",
+      "description": "4:00 pm",
+      "url": "https://www.kyfb.com/insurance/",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
