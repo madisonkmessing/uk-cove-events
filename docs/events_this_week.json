@@ -1,127 +1,8 @@
 {
-  "generated_at": "2026-12-14T12:10:39.218526Z",
-  "week_of": "2026-12-14",
+  "generated_at": "2026-12-21T03:46:27.210280Z",
+  "week_of": "2026-12-21",
   "count": 12,
   "events": [
-    {
-      "title": "The Lexington Theatre Company Quartet at Kenwick Table",
-      "source": "tadoo",
-      "start": "2026-12-19T00:00:00+00:00",
-      "end": null,
-      "location": "Kenwick Table",
-      "description": "Come hear our incredible The Lexington Theatre Company Quartet perform unique arrangements of your favorite showtunes!  It's always a packed house and so much fun!  \n\nFREE to attend! Drinks and food available from Kenwick Table",
-      "url": null,
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "community",
-        "lexington"
-      ],
-      "score": 5.5,
-      "is_top_pick": true
-    },
-    {
-      "title": "Vienna Light Orchestra Christmas Tour.",
-      "source": "tadoo",
-      "start": "2026-12-20T00:00:00+00:00",
-      "end": null,
-      "location": "Singletary Center for The Arts",
-      "description": "Vienna Light Orchestra brings its Christmas concert to the stage with live orchestral music, extraordinary vocalists, immersive lighting and a forest of brilliantly lit Christmas trees. Inspired by Vienna traditions, this show combines an unforgettab",
-      "url": null,
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "community",
-        "lexington"
-      ],
-      "score": 4.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Women's Basketball at Le Moyne",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Donald J. Savage '51 Basketball Arena / Syracuse, N.Y.",
-      "description": "W 81-29",
-      "url": "https://ukathletics.com/sports/wbball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Volleyball vs. Wisconsin",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Lexington, Ky.",
-      "description": "L 3-1",
-      "url": "https://ukathletics.com/sports/wvball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Women's Gymnastics vs. Blue-White Meet (EXH)",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Lexington, Ky. | Historic Memorial Coliseum",
-      "description": "7:30 pm",
-      "url": "https://ukathletics.com/sports/wgym/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Men's Basketball vs. North Carolina",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Madison Square Garden | New York",
-      "description": "2:30 pm",
-      "url": "https://ukathletics.com/sports/mbball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
-    {
-      "title": "Kentucky Women's Basketball vs. Virginia",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Bridgestone Arena / Nashville, Tenn.",
-      "description": "3:30 pm",
-      "url": "https://ukathletics.com/sports/wbball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": false
-    },
     {
       "title": "Kentucky Men's Basketball vs. Sacred Heart",
       "source": "uk_athletics",
@@ -137,7 +18,7 @@
         "school spirit"
       ],
       "score": 2.0,
-      "is_top_pick": false
+      "is_top_pick": true
     },
     {
       "title": "Kentucky Women's Basketball vs. Kent State",
@@ -203,6 +84,125 @@
       "tags": [
         "sports",
         "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky Men's Basketball at Oklahoma",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Lloyd Noble Center | Norman, Okla.",
+      "description": "4:00 pm",
+      "url": "https://ukathletics.com/sports/mbball/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky vs. Auburn",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Historic Memorial Coliseum",
+      "description": "12:00 pm",
+      "url": "https://www.kroger.com",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky vs. Ole Miss",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
+      "description": "7:00 pm",
+      "url": "https://www.arh.org/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky Women's Basketball at Missouri",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Mizzou Arena / Columbia, Mo.",
+      "description": "7:30 pm",
+      "url": "https://ukathletics.com/sports/wbball/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Kentucky Women's Gymnastics vs. Ohio State",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Lexington, Ky. | Historic Memorial Coliseum",
+      "description": "7:00 pm",
+      "url": "https://ukathletics.com/sports/wgym/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "A Celtic Christmas.",
+      "source": "tadoo",
+      "start": "2026-12-23T00:30:00+00:00",
+      "end": null,
+      "location": "Lexington Opera House",
+      "description": "Direct from New York\u2019s Off-Broadway and London\u2019s West End, A Taste of Ireland Company presents \"A Celtic Christmas,\" a holiday show featuring world-class Irish dancers and musicians. The performance combines traditional Irish music and dance with Chr",
+      "url": null,
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "community",
+        "lexington"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
+      "title": "Bolo Mules.",
+      "source": "tadoo",
+      "start": "2026-12-31T01:00:00+00:00",
+      "end": null,
+      "location": "Manchester Music Hall",
+      "description": "This ten-piece Kentucky band revisits country hits of the 1990s, pairing its covers with theatrical stage personas. The show combines live music with character-driven comedy and a dancehall atmosphere.",
+      "url": null,
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "community",
+        "lexington"
       ],
       "score": 2.0,
       "is_top_pick": false
