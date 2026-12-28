@@ -1,25 +1,8 @@
 {
-  "generated_at": "2026-12-21T03:46:27.210280Z",
-  "week_of": "2026-12-21",
+  "generated_at": "2026-12-28T04:31:37.078446Z",
+  "week_of": "2026-12-28",
   "count": 12,
   "events": [
-    {
-      "title": "Kentucky Men's Basketball vs. Sacred Heart",
-      "source": "uk_athletics",
-      "start": null,
-      "end": null,
-      "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
-      "description": "1:00 pm",
-      "url": "https://ukathletics.com/sports/mbball/schedule/",
-      "open_to_all_uk": true,
-      "interest_signal": 0,
-      "tags": [
-        "sports",
-        "school spirit"
-      ],
-      "score": 2.0,
-      "is_top_pick": true
-    },
     {
       "title": "Kentucky Women's Basketball vs. Kent State",
       "source": "uk_athletics",
@@ -35,16 +18,16 @@
         "school spirit"
       ],
       "score": 2.0,
-      "is_top_pick": false
+      "is_top_pick": true
     },
     {
-      "title": "Kentucky Men's Basketball vs. Gardner-Webb",
+      "title": "Kentucky vs. Gardner-Webb",
       "source": "uk_athletics",
       "start": null,
       "end": null,
       "location": "Rupp Arena at Central Bank Center | Lexington, Ky.",
       "description": "7:00 pm",
-      "url": "https://ukathletics.com/sports/mbball/schedule/",
+      "url": "https://www.kroger.com",
       "open_to_all_uk": true,
       "interest_signal": 0,
       "tags": [
@@ -157,6 +140,23 @@
       "is_top_pick": false
     },
     {
+      "title": "Kentucky Track & Field vs. Rod McCravy Memorial Invitational (Day 1)",
+      "source": "uk_athletics",
+      "start": null,
+      "end": null,
+      "location": "Louisville, Ky. | Norton Center",
+      "description": "TBA",
+      "url": "https://ukathletics.com/sports/track/schedule/",
+      "open_to_all_uk": true,
+      "interest_signal": 0,
+      "tags": [
+        "sports",
+        "school spirit"
+      ],
+      "score": 2.0,
+      "is_top_pick": false
+    },
+    {
       "title": "Kentucky Women's Gymnastics vs. Ohio State",
       "source": "uk_athletics",
       "start": null,
@@ -174,12 +174,12 @@
       "is_top_pick": false
     },
     {
-      "title": "A Celtic Christmas.",
+      "title": "Bolo Mules.",
       "source": "tadoo",
-      "start": "2026-12-23T00:30:00+00:00",
+      "start": "2026-12-31T01:00:00+00:00",
       "end": null,
-      "location": "Lexington Opera House",
-      "description": "Direct from New York\u2019s Off-Broadway and London\u2019s West End, A Taste of Ireland Company presents \"A Celtic Christmas,\" a holiday show featuring world-class Irish dancers and musicians. The performance combines traditional Irish music and dance with Chr",
+      "location": "Manchester Music Hall",
+      "description": "This ten-piece Kentucky band revisits country hits of the 1990s, pairing its covers with theatrical stage personas. The show combines live music with character-driven comedy and a dancehall atmosphere.",
       "url": null,
       "open_to_all_uk": true,
       "interest_signal": 0,
@@ -191,12 +191,12 @@
       "is_top_pick": false
     },
     {
-      "title": "Bolo Mules.",
+      "title": "NYE with Local Honeys.",
       "source": "tadoo",
-      "start": "2026-12-31T01:00:00+00:00",
+      "start": "2027-01-01T02:00:00+00:00",
       "end": null,
-      "location": "Manchester Music Hall",
-      "description": "This ten-piece Kentucky band revisits country hits of the 1990s, pairing its covers with theatrical stage personas. The show combines live music with character-driven comedy and a dancehall atmosphere.",
+      "location": "The Burl",
+      "description": "With a deep commitment to honoring the traditional music of their home state, the beloved Kentucky act The Local Honeys compose original music that tells the stories, trials\u00a0and songs of the mountains and people of southern Appalachia.",
       "url": null,
       "open_to_all_uk": true,
       "interest_signal": 0,
